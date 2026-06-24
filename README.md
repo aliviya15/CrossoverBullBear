@@ -1,32 +1,76 @@
-# Crossover BullBear — Aliviya
+# CrossoverBullBear
+Built because I got tired of staring at charts waiting for trend shifts. BullBear highlights crossover moments the instant they matter.
 
-A clean, beginner-friendly trading chart that highlights EMA crossover candles in real time.
 
-## Features
+Crossover BullBear
 
-- **Live market data** from Binance (REST + WebSocket)
-- **Candlestick chart** with real-time price updates
-- **EMA crossover system** — signals confirmed only after candle close
-- **Minimal highlight logic** — only the exact crossover candle changes color
-- **Settings** — EMA on by default, period options: 20, 50, 100, 200 (default 50)
-- **Responsive** — works on mobile and desktop
+> Spot trend changes before everyone else notices them.
 
-## Run locally
 
-```bash
-npm install
-npm run dev
-```
 
-Open the URL shown in the terminal (usually `http://localhost:5173`).
+## 📊 How It Works
 
-## Build
+### 🟢 Green Candle
+Normal bullish movement
 
-```bash
-npm run build
-npm run preview
-```
+### 🔴 Red Candle
+Normal bearish movement
 
-## Disclaimer
+### 🔵 Blue Candle
+Bullish EMA crossover detected
 
-For educational purposes only. Not financial advice.
+➡️ Previous candle closed below EMA
+
+➡️ Current candle closed above EMA
+
+➡️ Possible trend reversal to bullish
+
+### 🟠 Orange Candle
+Bearish EMA crossover detected
+
+➡️ Previous candle closed above EMA
+
+➡️ Current candle closed below EMA
+
+➡️ Possible trend reversal to bearish
+
+### 🟣 Purple Line
+EMA trend line used for crossover detection
+
+---
+
+## 🎯 Why BullBear?
+
+Most traders manually search for EMA crossovers.
+
+BullBear eliminates that process by transforming crossover candles into instantly recognizable visual signals.
+
+Instead of:
+
+❌ Searching charts
+
+❌ Watching EMA continuously
+
+❌ Missing crossover entries
+
+You get:
+
+✅ Instant visual detection
+
+✅ Faster decision making
+
+✅ Cleaner chart experience
+
+---
+
+## 💡 Core Innovation
+
+Traditional charts show the crossover.
+
+BullBear highlights the exact candle where the crossover happens.
+
+That single visual change makes trend shifts easier to identify at a glance.
+
+---
+
+Built by **Aliviya Guha Majumder**
